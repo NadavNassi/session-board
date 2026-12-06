@@ -1,0 +1,5 @@
+{
+  "name": "session-board",
+  "owner": { "name": "NadavNassi" },
+  "plugins": [{ "name": "session-board", "source": "./" }]
+}

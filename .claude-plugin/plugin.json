@@ -1,0 +1,6 @@
+{
+  "name": "session-board",
+  "version": "0.1.0",
+  "description": "A live pane listing every running Claude Code session with its status and task list",
+  "types": "./types/index.d.ts"
+}
